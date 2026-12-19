@@ -4,7 +4,17 @@ Day 1
 18 December 2026
 Problem Descriptions
 
-1. Annual Personal Income Tax Calculator
-2. Freight Cargo Multi-Zone Distance and Hazard Tariff
-3. Calendar Next-Day Date Rollover Calculator
-4. Minimum Angle Calculator
+Annual Personal Income Tax Calculator
+Freight Cargo Multi-Zone Distance and Hazard Tariff
+Calendar Next-Day Date Rollover Calculator
+Minimum Angle Calculator
+
+
+Day 2
+19 December 2026
+Problem Descriptions
+
+Hotel Room Tariff With Season, Weekend & Breakfast Rules
+Warehouse Four-Corner Overlap Rectangle Checker
+Three-Factor Loan Approval Risk Tier Screener
+Quadratic Equation Roots Nature and Value Finder
