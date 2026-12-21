@@ -17,3 +17,12 @@
 - Warehouse Four-Corner Overlap Rectangle Checker
 - Three-Factor Loan Approval Risk Tier Screener
 - Quadratic Equation Roots Nature and Value Finder
+
+## Day 3 – 20 December 2026
+
+### Problem Descriptions
+
+- Smart Thermostat Seasonal Energy Mode Selector 
+- Combined Access Rights Checker
+- University Ending Score and Honors Standing Converter 
+- Water Supply Meter Tiered Commercial Bill 
