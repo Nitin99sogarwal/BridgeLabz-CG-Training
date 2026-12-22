@@ -18,7 +18,7 @@
 - Three-Factor Loan Approval Risk Tier Screener
 - Quadratic Equation Roots Nature and Value Finder
 
-## Day 3 – 20 December 2026
+## Day 3 – 21 December 2026
 
 ### Problem Descriptions
 
@@ -27,3 +27,10 @@
 - University Ending Score and Honors Standing Converter
 - Water Supply Meter Tiered Commercial Bill
 - Exact Change Coin & Note Minimum Breakdown
+
+## Day 4 – 22 December 2026
+
+### Problem Descriptions
+
+- Train Arrival Time Calculator With 24-Hour Day Rollover
+- Parcel Delivery Priority Lane Score Assigner
