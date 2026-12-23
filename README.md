@@ -34,3 +34,12 @@
 
 - Train Arrival Time Calculator With 24-Hour Day Rollover
 - Parcel Delivery Priority Lane Score Assigner
+
+## Day 5 – 23 December 2026
+
+### Problem Descriptions
+
+- Clockwise Spiral Traversal of a 3-by-3 Grid 
+- Saddle Point Finder in a 3-by-3 Grid 
+- In-Place 90-Degree Clockwise Matrix Rotation 
+- Pascal's Triangle Generator 
