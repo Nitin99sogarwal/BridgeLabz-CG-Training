@@ -42,4 +42,13 @@
 - Clockwise Spiral Traversal of a 3-by-3 Grid 
 - Saddle Point Finder in a 3-by-3 Grid 
 - In-Place 90-Degree Clockwise Matrix Rotation 
-- Pascal's Triangle Generator 
+- Pascal's Triangle Generator
+
+## Day 6 – 24 December 2026
+
+### Problem Descriptions
+
+- Maximum Profit from One Buy and One Later Sell
+- Maximum Sum of a Contiguous Daily Profit/Loss Streak
+- Zero Rows and Columns Containing an Original Zero in a Grid
+- Longest Consecutive Number Sequence in an Unsorted Array
